@@ -1,0 +1,30 @@
+<h2>投稿編集</h2>
+
+<%= form_with model: @post do |form| %>
+  <% if @post.errors.any? %>
+    <div class="alert">
+      <% @post.errors.full_messages.each do |message| %>
+        <p><%= message %></p>
+      <% end %>
+    </div>
+  <% end %>
+
+  <div>
+    <%= form.label :title, "タイトル" %><br>
+    <%= form.text_field :title, maxlength: 20 %>
+  </div>
+
+  <div>
+    <%= form.label :content, "投稿内容" %><br>
+    <%= form.text_area :content, maxlength: 200 %>
+  </div>
+
+  <div>
+    <%= form.label :image, "画像" %><br>
+    <%= form.file_field :image, accept: "image/*" %>
+  </div>
+
+  <p><%= form.submit "更新" %></p>
+<% end %>
+
+<%= link_to "投稿詳細へ戻る", post_path(@post) %>

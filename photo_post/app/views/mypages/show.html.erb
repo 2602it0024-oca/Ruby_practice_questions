@@ -1,0 +1,16 @@
+<h2>マイページ</h2>
+
+<p><strong>名前：</strong><%= @user.name %></p>
+
+<p><strong>メールアドレス：</strong><%= @user.email %></p>
+
+<div>
+  <strong>アイコン画像</strong>
+  <% if @user.icon.attached? %>
+    <%= image_tag @user.icon, width: 600, height: 600 %>
+  <% else %>
+    <%= image_tag "NoImage.png", width: 600, height: 600 %>
+  <% end %>
+</div>
+
+<p><%= link_to "編集", edit_mypage_path(@user) %></p>
