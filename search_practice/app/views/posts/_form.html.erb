@@ -1,0 +1,21 @@
+<%= form_with model: post do |form| %>
+  <% if post.errors.any? %>
+    <div class="alert">
+      <% post.errors.full_messages.each do |message| %>
+        <p><%= message %></p>
+      <% end %>
+    </div>
+  <% end %>
+
+  <div>
+    <%= form.label :title, "タイトル" %><br>
+    <%= form.text_field :title %>
+  </div>
+
+  <div>
+    <%= form.label :content, "投稿内容" %><br>
+    <%= form.text_area :content %>
+  </div>
+
+  <%= form.submit post.persisted? ? "更新" : "投稿" %>
+<% end %>

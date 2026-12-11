@@ -1,0 +1,67 @@
+body {
+  margin: 0;
+}
+
+.site-header {
+  background-color: #ff9900;
+}
+
+.site-navigation {
+  width: 65%;
+  margin: 0 auto;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.site-navigation a {
+  color: white;
+  text-decoration: none;
+}
+
+.page-content {
+  width: 65%;
+  margin-left: 25%;
+}
+
+.results-heading {
+  margin-top: 40px;
+}
+
+.post-results,
+.user-results {
+  border-collapse: collapse;
+}
+
+.post-results {
+  width: 100%;
+}
+
+.user-results {
+  width: 270px;
+}
+
+.post-results th,
+.post-results td,
+.user-results th,
+.user-results td {
+  border: 1px solid gray;
+}
+
+.post-results th:first-child {
+  width: 25%;
+}
+
+.detail-cell {
+  border: none !important;
+  white-space: nowrap;
+}
+
+.notice {
+  color: green;
+}
+
+.alert {
+  color: red;
+}

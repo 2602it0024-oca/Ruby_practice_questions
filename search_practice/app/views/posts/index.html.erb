@@ -1,0 +1,41 @@
+<h1>投稿一覧</h1>
+
+<h2>投稿検索</h2>
+
+<%= search_form_for @q, url: posts_path do |f| %>
+  <div>
+    <%= f.label :title_cont, "タイトル" %>
+    <%= f.search_field :title_cont %>
+  </div>
+
+  <div>
+    <%= f.label :content_cont, "投稿内容" %>
+    <%= f.search_field :content_cont %>
+  </div>
+
+  <%= f.submit "検索" %>
+<% end %>
+
+<h2 class="results-heading">一覧</h2>
+
+<table class="post-results">
+  <thead>
+    <tr>
+      <th>タイトル</th>
+      <th>投稿内容</th>
+      <th class="detail-cell"></th>
+    </tr>
+  </thead>
+
+  <tbody>
+    <% @posts.each do |post| %>
+      <tr>
+        <td><%= post.title %></td>
+        <td><%= post.content %></td>
+        <td class="detail-cell">
+          <%= link_to "投稿詳細", post_path(post) %>
+        </td>
+      </tr>
+    <% end %>
+  </tbody>
+</table>
