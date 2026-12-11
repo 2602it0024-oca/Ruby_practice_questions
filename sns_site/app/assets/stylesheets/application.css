@@ -1,0 +1,61 @@
+body {
+  margin: 0;
+}
+
+.site-header {
+  background-color: #004da5;
+}
+
+.site-navigation {
+  width: 80%;
+  margin: 0 auto;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.site-navigation a {
+  color: white;
+  text-decoration: none;
+}
+
+.page-content {
+  width: 80%;
+  margin: 0 auto;
+}
+
+.top-page {
+  text-align: center;
+}
+
+.profile-edit-link {
+  display: inline-block;
+  background-color: #00c52b;
+  color: white;
+  padding: 2px 5px;
+  border-radius: 3px;
+  text-decoration: none;
+}
+
+.notice {
+  color: green;
+}
+
+.alert {
+  color: red;
+}
+
+.posts-table {
+  width: 100%;
+  margin-top: 20px;
+}
+
+.favorite-count {
+  text-align: center;
+}
+
+.favorite-link,
+.favorite-link:visited {
+  color: blue;
+}

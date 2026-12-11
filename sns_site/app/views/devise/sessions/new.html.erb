@@ -1,0 +1,27 @@
+<h2>ログイン</h2>
+
+<%= form_for(resource, as: resource_name,
+             url: session_path(resource_name)) do |f| %>
+  <div>
+    <%= f.label :name, "名前" %><br>
+    <%= f.text_field :name, autofocus: true %>
+  </div>
+
+  <div>
+    <%= f.label :password, "パスワード" %><br>
+    <%= f.password_field :password, autocomplete: "current-password" %>
+  </div>
+
+  <% if devise_mapping.rememberable? %>
+    <div>
+      <%= f.check_box :remember_me %>
+      <%= f.label :remember_me, "ログイン状態を保持" %>
+    </div>
+  <% end %>
+
+  <%= f.submit "ログイン" %>
+<% end %>
+
+<%= link_to "サインアップ", new_user_registration_path %><br>
+<%= link_to "パスワードをお忘れですか?", new_user_password_path %><br>
+<%= link_to "トップ画面に戻る", root_path %>

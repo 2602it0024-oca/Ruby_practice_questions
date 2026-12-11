@@ -1,0 +1,15 @@
+<h2><%= @user.name %></h2>
+
+<%= link_to "マイページ編集",
+            edit_mypage_path(@user),
+            class: "profile-edit-link" %>
+
+<p>
+  <strong>メールアドレス:</strong>
+  <%= @user.email %>
+</p>
+
+<p>
+  <strong>自己紹介:</strong>
+  <%= @user.content %>
+</p>
