@@ -1,0 +1,53 @@
+body {
+  margin: 0;
+}
+
+.site-header {
+  background-color: #ff9900;
+}
+
+.site-navigation {
+  width: 65%;
+  margin: 0 auto;
+  min-height: 48px;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+}
+
+.site-navigation a {
+  color: white;
+  text-decoration: none;
+}
+
+.page-content {
+  width: 70%;
+  margin: 0 auto;
+}
+
+.results-heading {
+  margin-top: 40px;
+}
+
+.cooking-results {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.cooking-results th,
+.cooking-results td {
+  border: 1px solid gray;
+}
+
+.detail-cell {
+  border: none !important;
+  white-space: nowrap;
+}
+
+.notice {
+  color: green;
+}
+
+.alert {
+  color: red;
+}

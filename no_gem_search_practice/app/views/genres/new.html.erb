@@ -1,0 +1,14 @@
+<h1>新規ジャンル</h1>
+
+<%= form_with model: @genre do |form| %>
+  <% @genre.errors.full_messages.each do |message| %>
+    <p class="alert"><%= message %></p>
+  <% end %>
+
+  <div>
+    <%= form.label :name, "ジャンル名" %><br>
+    <%= form.text_field :name %>
+  </div>
+
+  <p><%= form.submit "登録" %></p>
+<% end %>
